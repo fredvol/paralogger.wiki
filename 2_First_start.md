@@ -1,4 +1,4 @@
-# First Start:
+# First Start: 
 
 ## Wiring:
 
@@ -29,12 +29,15 @@ Then:
 
 Photo of the mounting so far:
 [[/ressources/setting1_recto.jpg|Recto]]
+
 [[/ressources/setting1_zoom.jpg|Zoom]]
+
 [[/ressources/setting1_verso.jpg|Verso]]
 
 **Video of one of the first run:**
-
-[Video first run ](ressources/VID_20190903_frist_trial.mp4 "PVi")deo frist run
+[![First trial Video](/ressources/preview_vimeo_frist_trial.jpg)](https://vimeo.com/357647270)
+ 
+[ an other linkVideo first run ](ressources/VID_20190903_frist_trial.mp4 "Video frist run")
 
 
 
@@ -43,5 +46,3 @@ Photo of the mounting so far:
 * learn if the frame selection has a influence
 * reduce battery and wire
 * make a case.
-
-
