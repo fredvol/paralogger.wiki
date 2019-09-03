@@ -29,7 +29,7 @@ Photo of the mounting so far:
 
 Video of one of the first runs:
 <video src="ressources/VID_20190903_frist_trial.mp4" width="320" height="200" controls preload></video>
-
+[[ressources/VID_20190903_frist_trial.mp4|Recto]]
 
 ## Todo:
 * Learn more about the battery specs , and adjust the battery parameters
