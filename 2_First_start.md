@@ -22,7 +22,10 @@ Then:
 * Calibrate sensor ( compass, gyro, accelero, level horizon)
 * add some battery specs ( number of cell in serie)
 * Adjust some parameters: 
-    * Sd logging > SD_LOGPROFILE= 19  ( default set + Estimator replay+ High rate)
+    * Sd logging > SDLOG_MODE= from boot to shutdown 
+    * Sd logging > SDLOG_PROFILE= 19  ( default set + Estimator replay+ High rate)
+
+Then reboot
 
 ## setting and first run
 
