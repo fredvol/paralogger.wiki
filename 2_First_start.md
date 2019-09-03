@@ -1,11 +1,12 @@
 # First Start:
 
 ## Wiring:
+
 Here the first thing I did:
+
 * Insert sd card
 * plus the ESP-01 on top of the pixracer (for wifi connection)
 * plug the power cable and the gps cable
-
 
 ## Software
 
@@ -15,6 +16,7 @@ Install Qground control:
 [https://docs.qgroundcontrol.com/en/getting_started/download_and_install.html](https://docs.qgroundcontrol.com/en/getting_started/download_and_install.html)|
 
 Then:
+
 * Use Qgroundcontrol to chnage the firmware  from Aurdupilot to Px4 ( V1.9.2,  July 2019)
 * select  a random frame : "generic quatrotor X"
 * Calibrate sensor ( compass, gyro, accelero, level horizon)
@@ -24,12 +26,17 @@ Then:
 
 ## setting and first run
 
+
 Photo of the mounting so far:
 [[/ressources/setting1_recto.jpg|Recto]]
+[[/ressources/setting1_zoom.jpg|Zoom]]
+[[/ressources/setting1_verso.jpg|Verso]]
 
-Video of one of the first runs:
-<video src="ressources/VID_20190903_frist_trial.mp4" width="320" height="200" controls preload></video>
-[[ressources/VID_20190903_frist_trial.mp4|Recto]]
+**Video of one of the first run:**
+
+[Video first run ](ressources/VID_20190903_frist_trial.mp4 "PVi")deo frist run
+
+
 
 ## Todo:
 * Learn more about the battery specs , and adjust the battery parameters
