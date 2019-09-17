@@ -21,6 +21,8 @@ Construction:
 
 # drilling template
 Here the detail of the drilling template:
+TODO : To complete
+
 
 
 # Making:
