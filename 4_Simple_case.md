@@ -1,3 +1,5 @@
+# intro
+
 The idea is just to have a simple case done in one children nap !
 
 Avatange of a case:
@@ -6,11 +8,45 @@ Avatange of a case:
 * keep a good horizontal level
  
 Material used:
-* Sheet of styroglass ( kind of plexiglass) , transparent is usefull to see the led state.
+* Sheet of styroglass: 2mm thickness (kind of plexiglass), polycarbonate should work also.
 * Bolts : 
- * M2 for Gps board
- * M3 for the pixracer board
+    * M2 x 20 for Gps board
+    * M3 X 20 for the pixracer board
 
 Construction:
-The electronics board should no touch the styroglass , to keep then apart I used pile of nuts..
+* Transparent is usefull to see the led state.
+* The electronics board should no touch the styroglass , to keep then apart I used pile of nuts..
 
+
+
+# drilling template
+Here the detail of the drilling template:
+
+
+# Making:
+
+Here the bottom part:
+
+[[/ressources/bottom.jpg|bottom]]
+
+Then with board mounted:
+
+**Bottom view:**
+
+[[/ressources/finish_bottom.jpg|finish_bottom]]
+
+**The side view** 
+Usefull to count the number of nuts:
+Note: the usb port should be accessible.
+
+[[/ressources/finish_side.jpg|finish_side]]
+
+**Top view:**
+Note: the a cut shoul dbe done on the top, to let the connectic accessible that's allow also to have slimer case.
+It might be interesting to have a appendice to protect the wifi - esp) module.
+
+[[/ressources/finish_top.jpg|Top]]
+
+**Top view with wifi module:**
+
+[[/ressources/finish_top_esp.jpg|Top_esp]]
