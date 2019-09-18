@@ -27,10 +27,10 @@ Here the detail of the drilling template:
 and several  format of it:
  * <a href="ressources/pixracer_case_V1/case_V1_drilling_template.3dm">3DM template</a>
  * <a href="ressources/pixracer_case_V1/case_V1_drilling_template.dxf">DXF template</a>
- * <a href="ressources/pixracer_case_V1/Drilling_template_case_V1.pdf"> PDF template</a> 
+ * <a href="ressources/pixracer_case_V1/Drilling_template_case_V1.pdf">PDF template</a> 
 
 
-# Making:
+# making:
 
 Here the bottom part:
 
@@ -57,3 +57,9 @@ It might be interesting to have a appendice to protect the wifi - esp) module.
 **Top view with wifi module:**
 
 [[/ressources/finish_top_esp.jpg|Top_esp]]
+
+
+# To-Do:
+ * 3D-print one
+ * covert the wifi module
+ add velcro on botton to attach on a cockpit or seat plate.
