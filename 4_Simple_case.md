@@ -21,8 +21,13 @@ Construction:
 
 # drilling template
 Here the detail of the drilling template:
-TODO : To complete
 
+[[ressources/pixracer_case_V1/preview_drill_template_V1.jpg|Drill template]]
+
+and several  format of it:
+ * PDF:  [[ressources/pixracer_case_V1/Drilling_template_case_V1.pdf|PDF template]]
+ * 3DM:  [[ressources/pixracer_case_V1/case_V1_drilling_template.3dm|3DM template]]
+ * DXF:  [[ressources/pixracer_case_V1/case_V1_drilling_template.dxf|DXF template]]
 
 
 # Making:
