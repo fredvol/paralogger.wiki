@@ -27,7 +27,7 @@ Here the detail of the drilling template:
 and several  format of it:
  * PDF:  [[ressources/pixracer_case_V1/Drilling_template_case_V1.pdf|PDF template]]
  * 3DM:  [[ressources/pixracer_case_V1/case_V1_drilling_template.3dm|3DM template]]
- * DXF:  [[ressources/pixracer_case_V1/case_V1_drilling_template.dxf|DXF template]]
+ * <a href="file://ressources/pixracer_case_V1/case_V1_drilling_template.dxf"> DXF template</a> 
 
 
 # Making:
