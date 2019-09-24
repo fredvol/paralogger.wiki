@@ -24,12 +24,6 @@ Comments
 * Missing the pendulum attachement on the video.
 
 
-Construction:
-* Transparent is usefull to see the led state.
-* The electronics board should no touch the styroglass , to keep then apart I used pile of nuts..
-
-
-
 # To-Do:
  * Adjust  resampling rate
  * better pendulum system
