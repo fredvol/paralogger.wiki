@@ -11,9 +11,11 @@ Work in progress , slowly !
 * [Simple_case](https://github.com/fredvol/paralogger/wiki/Simple_case)
 
 ## Progress ##
-* [2_First_start](https://github.com/fredvol/paralogger/wiki/2_First_start)
-* [3_First_logs](https://github.com/fredvol/paralogger/wiki/3_First_logs)
+* [First_start](https://github.com/fredvol/paralogger/wiki/First_start)
+* [First_logs](https://github.com/fredvol/paralogger/wiki/First_logs)
 
+##Embedded Software ##
+* [PX4 Parameters list](https://github.com/fredvol/paralogger/wiki/px4_parameters_list)
 
 ## Validation ##
 * [pendulum (pitch, roll)](https://github.com/fredvol/paralogger/wiki/4_Simple_case)
