@@ -2,7 +2,7 @@ Welcome to the paralogger wiki!
 
 Here misc information about build a datalogger for paraglider EN testing
 
-This wiki is more like a memo, than a real wiki.
+Hot topic will be more on the issues section.
 
 Work in progress , slowly !
 
