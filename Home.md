@@ -16,4 +16,4 @@ Work in progress , slowly !
 
 
 ## Validation ##
-* [pitch pendulum](https://github.com/fredvol/paralogger/wiki/4_Simple_case)
+* [pendulum (pitch, roll)](https://github.com/fredvol/paralogger/wiki/4_Simple_case)
