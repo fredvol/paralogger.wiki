@@ -6,7 +6,7 @@ Hot topic will be more on the issues section.
 
 Work in progress , slowly !
 
-## Hardware:##
+## Hardware: ##
 * [Hardware-selection](https://github.com/fredvol/paralogger/wiki/Hardware-selection)
 * [Simple_case](https://github.com/fredvol/paralogger/wiki/Simple_case)
 
