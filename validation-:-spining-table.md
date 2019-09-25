@@ -6,8 +6,10 @@ the idea is to have a table rotating , where the logger is fixed flat.
 
 ## Spining table construction ##
 ###  Dimension ###
- RPM = sqrt(G-Force / (0.00001118 x Rotor Radius [cm]))
- G-Force = 0.00001118 x Rotor Radius [cm] x (RPM)²
+
+*  RPM = sqrt(G-Force / (0.00001118 x Rotor Radius [cm]))
+
+*  G-Force = 0.00001118 x Rotor Radius [cm] x (RPM)²
 
 Some calculator online:
 
