@@ -18,4 +18,4 @@ Work in progress , slowly !
 * [PX4 Parameters list](https://github.com/fredvol/paralogger/wiki/px4_parameters_list)
 
 ## Validation ##
-* [pendulum (pitch, roll)](https://github.com/fredvol/paralogger/wiki/Simple_case)
+* [pendulum (pitch, roll)](https://github.com/fredvol/paralogger/wiki/pendulum-validation)
