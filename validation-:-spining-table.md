@@ -7,7 +7,9 @@ With higher rpm  it wiil help to validate the stability of the Level-horizontal 
  RPM = sqrt(G-Force / (0.00001118 x Rotor Radius [cm]))
  G-Force = 0.00001118 x Rotor Radius [cm] x (RPM)²
 
-Some calculator online
+Some calculator online:
 [http://www.calctool.org/CALC/phys/newtonian/centrifugal](http://www.calctool.org/CALC/phys/newtonian/centrifugal)
+
 [http://drycake.com/calculator/gforce.php](http://drycake.com/calculator/gforce.php)
+
 [https://druckerdiagnostics.com/g-force-calculator/](https://druckerdiagnostics.com/g-force-calculator/)
