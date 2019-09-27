@@ -55,4 +55,4 @@ We can also detect some roll movement , especially at the start.
 # To-Do:
  * better pendulum system
  * understand the missing point
- * tring why lower log rate
+ * trying with lower log rate, or other log mode.
