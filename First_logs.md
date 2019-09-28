@@ -1,16 +1,9 @@
-#Logs
+# Logs
 ## Frist logs
 
 Here the first  trial of log.
 Using :
 [https://review.px4.io](https://review.px4.io)
-
-**Normal log**
-[https://review.px4.io/plot_app?log=8218a36b-ef34-478e-a547-a9eff67db302](https://review.px4.io/plot_app?log=8218a36b-ef34-478e-a547-a9eff67db302)
-
-_Notes:_
-* sdlog_profile = 19 = Default set + Estimator replay (EKF2) + High rate
-* 40.6 Mb for 7min55s = 0.085 Mb/s = 5.1Mb/min
 
 
 **High rate log**
