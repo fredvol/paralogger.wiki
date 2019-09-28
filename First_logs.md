@@ -21,19 +21,20 @@ _Notes:_
 * the heading was not correct  ( instrument in my hand)
 
 ## SDLOG_MODE study
-Trying to have a better view on  the different log mode:
+Trying to have a better view on the different sdlog_mode:
 
- Details modes used: 
- 
-|mode  |   binary_value |   plain_text                                                                      |
-|----  |      ----      |      ----                                                                         |
-|   1  |   00000001     |   Default set                                                                     |
-|  19  |   00010011     |   Default set + Estimator replay (EKF2) + High rate                               |
-|  17  |   00010001     |   Default set + High rate                                                         |
-| 115  |   01110011     |   Default set + Estimator replay (EKF2) + High rate + Debug + Sensor comparison   |
-|  81  |   01010001     |   Default set + High rate + Sensor comparison                                     |
-|  97  |   01100001     |   Default set + Debug + Sensor comparison                                         |
-| 113  |   01110001     |   Default set + High rate + Debug + Sensor comparison                             |
+|mode  |   binary_value | Debit[mb/s]  |plain_text                                                                      |
+|----  |      ----      |   ----       |   ----                                                                         |
+|   1  |   00000001     |   0.012      |Default set                                                                     |
+|  17  |   00010001     |   0.0809     |Default set + High rate                                                         |
+|  19  |   00010011     |   0.102      |Default set + Estimator replay (EKF2) + High rate                               |
+|  81  |   01010001     |   0.0862     |Default set + High rate + Sensor comparison                                     |
+|  97  |   01100001     |   0.0167     |Default set + Debug + Sensor comparison                                         |
+| 113  |   01110001     |   0.0861     |Default set + High rate + Debug + Sensor comparison                             |
+| 115  |   01110011     |   0.0953     |Default set + Estimator replay (EKF2) + High rate + Debug + Sensor comparison   |
+
+_Notes:_
+* Stange that the mode #19 has more 'debit' than mode #115 as it is mode #19 + other stuffs (and frenquency are not lower !).
 
 **Frequency ( Hz) of log data depending of the sdlog_mode:**
 
