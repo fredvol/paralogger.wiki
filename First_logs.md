@@ -24,6 +24,7 @@ _Notes:_
 Trying to have a better view on  the different log mode:
 
  Details modes used: 
+ 
 |mode  |   binary_value |   plain_text                                                                      |
 |----  |      ----      |      ----                                                                         |
 |   1  |   00000001     |   Default set                                                                     |
