@@ -9,36 +9,39 @@ Using :
 [https://review.px4.io/plot_app?log=8218a36b-ef34-478e-a547-a9eff67db302](https://review.px4.io/plot_app?log=8218a36b-ef34-478e-a547-a9eff67db302)
 
 _Notes:_
-* 40.6 Mb for 7min55s = 5.1 Mb/min
+* sdlog_profile = 19 = Default set + Estimator replay (EKF2) + High rate
+* 40.6 Mb for 7min55s = 0.085 Mb/s = 5.1Mb/min
 
 
 **High rate log**
+
 [https://review.px4.io/plot_app?log=99809462-fe79-4bcb-9fb8-9fef33a93747](https://review.px4.io/plot_app?log=99809462-fe79-4bcb-9fb8-9fef33a93747)
 
 
 _Notes:_
-* 34.2 Mb for 5min35s = 6.1 Mb/min
+* sdlog_profile = 19 = Default set + Estimator replay (EKF2) + High rate
+* 34.2 Mb for 5min35s = 0.101 Mb/s =6.1 Mb/min
 * the heading was not correct  ( instrument in my hand)
 
-## SDLOG_MODE study
-Trying to have a better view on the different sdlog_mode:
+## SDLOG_PROFILE study
+Trying to have a better view on the different sdlog_profile:
 
-|mode  |   binary_value | Debit[mb/s]  |plain_text                                                                      |
-|----  |      ----      |   ----       |   ----                                                                         |
-|   1  |   00000001     |   0.012      |Default set                                                                     |
-|  17  |   00010001     |   0.0809     |Default set + High rate                                                         |
-|  19  |   00010011     |   0.102      |Default set + Estimator replay (EKF2) + High rate                               |
-|  81  |   01010001     |   0.0862     |Default set + High rate + Sensor comparison                                     |
-|  97  |   01100001     |   0.0167     |Default set + Debug + Sensor comparison                                         |
-| 113  |   01110001     |   0.0861     |Default set + High rate + Debug + Sensor comparison                             |
-| 115  |   01110011     |   0.0953     |Default set + Estimator replay (EKF2) + High rate + Debug + Sensor comparison   |
+|Profile|   binary_value | Debit[mb/s]  |plain_text                                                                      |
+|----   |      ----      |   ----       |   ----                                                                         |
+|   1   |   00000001     |   0.012      |Default set                                                                     |
+|  17   |   00010001     |   0.0809     |Default set + High rate                                                         |
+|  19   |   00010011     |   0.102      |Default set + Estimator replay (EKF2) + High rate                               |
+|  81   |   01010001     |   0.0862     |Default set + High rate + Sensor comparison                                     |
+|  97   |   01100001     |   0.0167     |Default set + Debug + Sensor comparison                                         |
+| 113   |   01110001     |   0.0861     |Default set + High rate + Debug + Sensor comparison                             |
+| 115   |   01110011     |   0.0953     |Default set + Estimator replay (EKF2) + High rate + Debug + Sensor comparison   |
 
 _Notes:_
-* Stange that the mode #19 has more 'debit' than mode #115 as it is mode #19 + other stuffs (and frenquency are not lower !).
+* Stange that the profile #19 has more 'debit' than profile #115 as it is profile #19 + other stuffs (and frenquency are not lower !).
 
-**Frequency ( Hz) of log data depending of the sdlog_mode:**
+**Frequency ( Hz) of log data depending of the sdlog_profile:**
 
-| Data \ Mode                | 1     | 17     | 19     | 81     | 97   | 113     | 115   |
+| Data \ Profile             | 1     | 17     | 19     | 81     | 97   | 113     | 115   |
 | -----------                | ---   | ---    | ---    | ---    | ---  | ---     | ---   |                        
 |actuator_controls_0         |  9.91 | 237.85 | 235.94 | 239.45 |  9.82 | 239.26 | 236.46|
 |actuator_outputs            |  9.91 | 237.79 | 235.88 | 239.42 |  9.82 | 239.25 | 236.42|
@@ -73,9 +76,9 @@ _Notes:_
 
 
 
-**Message_size (in bytes) of log data depending of the sdlog_mode:**
+**Message_size (in bytes) of log data depending of the sdlog_profile:**
 
-| Data \ Mode                | 1     | 17  | 19  | 81  | 97  | 113 | 115|
+| Data \ Profile             | 1     | 17  | 19  | 81  | 97  | 113 | 115|
 | -----------                | ---   | --- | --- | --- | --- | --- | ---|     
 |actuator_controls_0         |   48  | 48  | 48  | 48  | 48  | 48  | 48|
 |actuator_outputs            |   76  | 76  | 76  | 76  | 76  | 76  | 76|
