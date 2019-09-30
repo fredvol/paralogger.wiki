@@ -30,13 +30,13 @@ Comments
 * SDLOG_PROFILE= 83 
 * log at 250 hz , downsample at 125Hz
 
- * <a href="https://vimeo.com/363120540">Video spining table , speed : slow</a
+ * <a href="https://vimeo.com/363120540">Video spining table , speed : slow </a>
 
  __** The yaw Angle mesurement looks ok **__
 
 * <a href="https://review.px4.io/plot_app?log=b469450c-b9a0-41b6-a2f5-0f8ef7ec8ca2"> PX44 review link for the log of attempt 3 : https://review.px4.io/plot_app?log=b469450c-b9a0-41b6-a2f5-0f8ef7ec8ca2</a> 
 
 
-# To-Do:
+# To-Do: #
  * understand the missing point
  * Trying full speed

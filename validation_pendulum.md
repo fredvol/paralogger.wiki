@@ -58,11 +58,11 @@ Comments
 
 Results:
 
- * <a href="https://vimeo.com/363120540">Video </a
+ * <a href="https://vimeo.com/363120540">Video </a>
 
  __** The Pitch Angle mesurement looks good enough to continue**__
 
-# Ressources:#
+# Ressources: #
 
 * <a href="https://review.px4.io/plot_app?log=115d59c2-5ffb-4938-895c-ed789f14170c"> PX44 review link for the log of attempt 1 and 2 : https://review.px4.io/plot_app?log=115d59c2-5ffb-4938-895c-ed789f14170c</a> 
 
