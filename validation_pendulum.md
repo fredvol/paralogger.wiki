@@ -9,7 +9,7 @@ Hypothese:
 * Reconstruct the pendulum from an angle assuming it is a pendulum.
 
 Logger parameters:
-* SDLOG_PROFILE = 16  (default + estimator replay+ high rate ) 
+* SDLOG_PROFILE = 19  (default + estimator replay+ high rate ) 
 
 The data logger at 250hz are reample using Pandas resample: with interpolate(method='linear').
 * resample at 25 Hz
@@ -38,7 +38,7 @@ result:
 Better sync of the two, we can observe jitter around the perfect point. 
 We can also detect some roll movement , especially at the start.
 
-**I validate the syncro**
+
 
  * <a href="https://vimeo.com/362405823">Video </a> 
 
@@ -48,11 +48,27 @@ We can also detect some roll movement , especially at the start.
 
 [[ressources/pendulum1/resampling_25Hz_last_2.png|resampling_last_2]]
 
+# Thirs attempts 29/09/2019:
+With a new pendulum, better quality .
+
+Comments
+* SDLOG_PROFILE= 19 
+* log at 250 hz , downsample at 25Hz
+
+
+Results:
+
+ * <a href="https://vimeo.com/363120540">Video </a
+
+ __** The Pitch Angle mesurement looks good enough to continue**__
+
 # Ressources:#
 
-*  * <a href="https://review.px4.io/plot_app?log=115d59c2-5ffb-4938-895c-ed789f14170c"> PX44 review link for the log : https://review.px4.io/plot_app?log=115d59c2-5ffb-4938-895c-ed789f14170c</a> 
+* <a href="https://review.px4.io/plot_app?log=115d59c2-5ffb-4938-895c-ed789f14170c"> PX44 review link for the log of attempt 1 and 2 : https://review.px4.io/plot_app?log=115d59c2-5ffb-4938-895c-ed789f14170c</a> 
+
+* <a href="https://review.px4.io/plot_app?log=3487c0a5-0572-4742-be51-a29b747fb739"> PX44 review link for the log of attempt 3 : https://review.px4.io/plot_app?log=3487c0a5-0572-4742-be51-a29b747fb739</a> 
+
 
 # To-Do:
- * better pendulum system
  * understand the missing point
  * trying with lower log rate, or other log mode.

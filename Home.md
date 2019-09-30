@@ -18,4 +18,5 @@ Work in progress , slowly !
 * [PX4 Parameters list](https://github.com/fredvol/paralogger/wiki/px4_parameters_list)
 
 ## Validation ##
-* [pendulum (pitch, roll)](https://github.com/fredvol/paralogger/wiki/pendulum-validation)
+* [pendulum (pitch, roll)](https://github.com/fredvol/paralogger/wiki/validation_pendulum)
+* [Spining table ( yaw)](https://github.com/fredvol/paralogger/wiki/validation_spining-table)
