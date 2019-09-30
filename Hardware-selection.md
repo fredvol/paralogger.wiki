@@ -40,6 +40,7 @@ I keep the  one on the capacitor side , to reduce peak during plug/unplug.7
 ## Note:
 * Battery is way too big
 * connection and battery cable are to big , as we have no engine power to deal with  it can be smaller.
+* Maybe interesting to look at this one: mRo Control Zero F7 , [https://store.mrobotics.io/mRo-Control-Zero-F7-p/mro-ctrl-zero-f7.htm](https://store.mrobotics.io/mRo-Control-Zero-F7-p/mro-ctrl-zero-f7.htm)
 
 ## Todo:
 * Quick 3d printing case
