@@ -52,12 +52,12 @@ Clearly above a certain speed the result are not good , the virtual horizon leve
 Looks like it's more depend of the rotation speed tahn the G force (appear around 70 rpm ( rotation per minute)) 
 
 I added more info , on the simulation:
-[[ressources/2019-10_heli2/legend_graph.png|legend_graph]]
+[[ressources/2019_10_heli2/legend_graph.png|legend_graph]]
 
 ### Test at 34cm  radius ###
 
 The radius is 34cm ( from center of rotation , to the middle of the pixracer):
-[[ressources/2019-10_heli2/Radius_long_fast_speed.jpg|radius_long_fast_speed]]
+[[ressources/2019_10_heli2/Radius_long_fast_speed.jpg|radius_long_fast_speed]]
 
 Comments
 * SDLOG_PROFILE= 83 
@@ -70,8 +70,8 @@ The output curves
 Video results:
 * <a href="https://vimeo.com/364611485">Video spining table , speed : fast , dist : long </a>
 
-[![fast_speed_long](ressources/2019-10_heli2/Screenshot vimeo_long.png)](https://vimeo.com/364611485 "Video spining table , speed : fast , dist : long")
-
+ [![fast_speed_long](ressources/2019_10_heli2/Screenshot vimeo_long.png)](https://vimeo.com/364611485 "Video spining table , speed : fast , dist : long")
+ 
  [![Slow_speed](ressources/2019_09_heli1/Screenshot_vimeo_run_slow.png)](https://vimeo.com/363171689 "Video spining table , speed : slow")
 
 * <a href="https://review.px4.io/plot_app?log=7b9e4b07-5d78-48df-a80f-ef5f4f15778b"> PX4 review link for the log 34cm radius_ fast : https://review.px4.io/plot_app?log=7b9e4b07-5d78-48df-a80f-ef5f4f15778b</a>
@@ -94,7 +94,7 @@ Comments
 Video results:
  * <a href="https://vimeo.com/364615252">Video spining table , speed : fast , dist : short </a>
 
- [![fast_speed_long](ressources/2019-10_heli2/Screenshot _vimeo_fast_short.png)](https://vimeo.com/364615252 "Video spining table , speed : fast , dist : long")
+ [![fast_speed_long](ressources/2019_10_heli2/Screenshot _vimeo_fast_short.png)](https://vimeo.com/364615252 "Video spining table , speed : fast , dist : long")
 
 * <a href="https://review.px4.io/plot_app?log=84d77822-1b3d-4cb0-a40e-c9dd4629042f">  PX4 review link for the log 16.5cm radius_ fast : https://review.px4.io/plot_app?log=84d77822-1b3d-4cb0-a40e-c9dd4629042f</a> 
 
