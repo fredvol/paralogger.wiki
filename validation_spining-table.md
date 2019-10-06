@@ -70,7 +70,7 @@ The output curves
 Video results:
 * <a href="https://vimeo.com/364611485">Video spining table , speed : fast , dist : long </a>
 
- [![fast_speed_long](ressources/2019_10_heli2/Screenshot vimeo_long.png)](https://vimeo.com/364611485 "Video spining table , speed : fast , dist : long")
+ [![fast_speed_long](ressources/2019_10_heli2/Screenshot_vimeo_run_fast.png)](https://vimeo.com/364611485 "Video spining table , fast , long")
  
  [![Slow_speed](ressources/2019_09_heli1/Screenshot_vimeo_run_slow.png)](https://vimeo.com/363171689 "Video spining table , speed : slow")
 
@@ -94,7 +94,7 @@ Comments
 Video results:
  * <a href="https://vimeo.com/364615252">Video spining table , speed : fast , dist : short </a>
 
- [![fast_speed_long](ressources/2019_10_heli2/Screenshot _vimeo_fast_short.png)](https://vimeo.com/364615252 "Video spining table , speed : fast , dist : long")
+ [![fast_speed_long](ressources/2019_10_heli2/Screenshot_vimeo_fast_short.png)](https://vimeo.com/364615252 "Video spining table , speed : fast , dist : long")
 
 * <a href="https://review.px4.io/plot_app?log=84d77822-1b3d-4cb0-a40e-c9dd4629042f">  PX4 review link for the log 16.5cm radius_ fast : https://review.px4.io/plot_app?log=84d77822-1b3d-4cb0-a40e-c9dd4629042f</a> 
 
