@@ -2,9 +2,9 @@
 
 The idea is to validate the angle logging using a pendulum and overlaying the animation from the logger and the real video.
 
-# Protocole #
-The sensor is attach  to a bar , rotating.the speed is variable
-Then we recontruct the rotation using the "yaw" mesurement of the device.
+# Protocol #
+The sensor is attach  to a pendulum.
+Then we recontruct the rotation using the "pitch" mesurement of the device.
 and overlay the reconstruction with the reality.
 
 Sometime the bar disapear and the data are 'Nan', it is due to some drop-out of th SD card.
@@ -46,7 +46,6 @@ Better sync of the two, we can observe jitter around the perfect point.
 We can also detect some roll movement , especially at the start.
 
 
-
  * <a href="https://vimeo.com/362405823">Video </a> 
 
  Note by displaying the points, I noticed that some part are missing in the original log ( this why interpolate was not working)
@@ -55,7 +54,7 @@ We can also detect some roll movement , especially at the start.
 
 [[ressources/pendulum1/resampling_25Hz_last_2.png|resampling_last_2]]
 
-# Thirs attempts 29/09/2019:
+# Third attempts 29/09/2019:
 With a new pendulum, better quality .
 
 Comments
@@ -66,6 +65,8 @@ Comments
 Results:
 
  * <a href="https://vimeo.com/363120540">Video </a>
+
+  [![pendulum_validation](ressources/pendulum1/Screenshot _vimeo_pendulum.png)](https://vimeo.com/363120540 "Video pendulum , attemp 3")
 
  __** The Pitch Angle mesurement looks good enough to continue**__
 

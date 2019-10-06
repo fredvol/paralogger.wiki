@@ -37,9 +37,9 @@ Comments
 * SDLOG_PROFILE= 83 
 * log at 250 hz , downsample at 125Hz
 
- * <a href="https://vimeo.com/363120540">Video spining table , speed : slow </a>
+ * <a href="https://vimeo.com/363171689">Video spining table , speed : slow </a>
 
- [![Slow_speed](ressources/2019_09_heli1/Screenshot_vimeo_run_slow.png)](https://vimeo.com/363120540 "Video spining table , speed : slow")
+ [![Slow_speed](ressources/2019_09_heli1/Screenshot_vimeo_run_slow.png)](https://vimeo.com/363171689 "Video spining table , speed : slow")
 
  __** The yaw Angle mesurement looks ok **__
 
@@ -52,16 +52,21 @@ Clearly above a certain speed the result are not good , the virtual horizon leve
 Looks like it's more depend of the rotation speed tahn the G force (appear around 70 rpm ( rotation per minute)) 
 
 I added more info , on the simulation:
-[[ressources/heli2/legend_graph.png|legend_graph]]
+[[ressources/2019-10_heli2/legend_graph.png|legend_graph]]
 
 ### Test at 34cm  radius ###
 
 The radius is 34cm ( from center of rotation , to the middle of the pixracer):
-[[ressources/heli2/Radius_long_fast_speed.jpg|radius_long_fast_speed]]
+[[ressources/2019-10_heli2/Radius_long_fast_speed.jpg|radius_long_fast_speed]]
 
 Graphs:
 The output curves
-[[ressources/heli2/plot_log_27_2019_10_4.png|Graph_long_fast]]
+[[ressources/2019-10_heli2/plot_log_27_2019_10_4.png|Graph_long_fast]]
+
+ * <a href="https://vimeo.com/364611485">Video spining table , speed : fast , dist : long </a>
+
+ [![fast_speed_long](ressources/2019-10_heli2/Screenshot vimeo_long.png)](https://vimeo.com/364611485 "Video spining table , speed : fast , dist : long")
+
 
 * <a href="https://review.px4.io/plot_app?log=7b9e4b07-5d78-48df-a80f-ef5f4f15778b"> PX4 review link for the log 34cm radius_ fast : https://review.px4.io/plot_app?log=7b9e4b07-5d78-48df-a80f-ef5f4f15778b</a>
 
@@ -69,21 +74,21 @@ The output curves
 ### Test at 16.5cm  radius ###
 
 The radius is cm ( from center of rotation , to the middle of the pixracer):
-[[ressources/heli2/Radius_short_fast_speed.jpg|radius_short_fast_speed]]
+[[ressources/2019-10_heli2/Radius_short_fast_speed.jpg|radius_short_fast_speed]]
 
 Graphs:
 The output curves
-[[ressources/heli2/plot_log_27_2019_10_4.png|Graph_long_fast]]
+[[ressources/2019-10_heli2/plot_log_29_2019_10_4.png|Graph_long_fast]]
 
 Comments
 * SDLOG_PROFILE= 83 
 * log at 250 hz , downsample at 125Hz
 
- * <a href="https://vimeo.com/363120540">Video spining table , speed : slow </a>
+ * <a href="https://vimeo.com/364615252">Video spining table , speed : fast , dist : short </a>
 
- __** The yaw Angle mesurement looks ok **__
+ [![fast_speed_long](ressources/2019-10_heli2/Screenshot vimeo_short.png)](https://vimeo.com/364615252 "Video spining table , speed : fast , dist : long")
 
-* <a href="https://review.px4.io/plot_app?log=b469450c-b9a0-41b6-a2f5-0f8ef7ec8ca2"> PX4 review link for the log of attempt 3 : https://review.px4.io/plot_app?log=b469450c-b9a0-41b6-a2f5-0f8ef7ec8ca2</a> 
+* <a href="https://review.px4.io/plot_app?log=84d77822-1b3d-4cb0-a40e-c9dd4629042f">  PX4 review link for the log 16.5cm radius_ fast : https://review.px4.io/plot_app?log=84d77822-1b3d-4cb0-a40e-c9dd4629042f</a> 
 
 
 # To-Do: #
