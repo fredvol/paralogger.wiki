@@ -72,6 +72,7 @@ Video results:
 
 [![fast_speed_long](ressources/2019-10_heli2/Screenshot vimeo_long.png)](https://vimeo.com/364611485 "Video spining table , speed : fast , dist : long")
 
+ [![Slow_speed](ressources/2019_09_heli1/Screenshot_vimeo_run_slow.png)](https://vimeo.com/363171689 "Video spining table , speed : slow")
 
 * <a href="https://review.px4.io/plot_app?log=7b9e4b07-5d78-48df-a80f-ef5f4f15778b"> PX4 review link for the log 34cm radius_ fast : https://review.px4.io/plot_app?log=7b9e4b07-5d78-48df-a80f-ef5f4f15778b</a>
 
