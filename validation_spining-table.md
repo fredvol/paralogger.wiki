@@ -37,6 +37,40 @@ Comments
 * <a href="https://review.px4.io/plot_app?log=b469450c-b9a0-41b6-a2f5-0f8ef7ec8ca2"> PX44 review link for the log of attempt 3 : https://review.px4.io/plot_app?log=b469450c-b9a0-41b6-a2f5-0f8ef7ec8ca2</a> 
 
 
+## Test 04/10/2019 : Fast Rotation ##
+Try with fast rotation
+Clearly above a certain speed the result are not good , the virtual horizon level  is lost .
+Looks like it's more depend of the rotation speed tahn the G force (appear around 70 rpm ( rotation per minute)) 
+
+### Test at 34cm  radius###
+
+The radius is 34cm ( from center of rotation , to the middle of the pixracer):
+[[ressources/heli2/Radius_long_fast_speed.jpg|radius_long_fast_speed]]
+
+Graphs:
+The output curves
+[[ressources/heli2/plot_log_27_2019_10_4.png|Graph_long_fast]]
+
+### Test at 16.5cm  radius###
+
+The radius is cm ( from center of rotation , to the middle of the pixracer):
+[[ressources/heli2/Radius_short_fast_speed.jpg|radius_short_fast_speed]]
+
+Graphs:
+The output curves
+[[ressources/heli2/plot_log_27_2019_10_4.png|Graph_long_fast]]
+
+Comments
+* SDLOG_PROFILE= 83 
+* log at 250 hz , downsample at 125Hz
+
+ * <a href="https://vimeo.com/363120540">Video spining table , speed : slow </a>
+
+ __** The yaw Angle mesurement looks ok **__
+
+* <a href="https://review.px4.io/plot_app?log=b469450c-b9a0-41b6-a2f5-0f8ef7ec8ca2"> PX44 review link for the log of attempt 3 : https://review.px4.io/plot_app?log=b469450c-b9a0-41b6-a2f5-0f8ef7ec8ca2</a> 
+
+
 # To-Do: #
  * understand the missing point
  * Trying full speed
