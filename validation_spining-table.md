@@ -37,7 +37,7 @@ Comments
 * SDLOG_PROFILE= 83 
 * log at 250 hz , downsample at 125Hz
 
- * <a href="https://vimeo.com/363171689">Video spining table , speed : slow </a>
+* <a href="https://vimeo.com/363171689">Video spining table , speed : slow </a>
 
  [![Slow_speed](ressources/2019_09_heli1/Screenshot_vimeo_run_slow.png)](https://vimeo.com/363171689 "Video spining table , speed : slow")
 
@@ -59,13 +59,18 @@ I added more info , on the simulation:
 The radius is 34cm ( from center of rotation , to the middle of the pixracer):
 [[ressources/2019-10_heli2/Radius_long_fast_speed.jpg|radius_long_fast_speed]]
 
+Comments
+* SDLOG_PROFILE= 83 
+* log at 250 hz , downsample at 125Hz
+
 Graphs:
 The output curves
 [[ressources/2019-10_heli2/plot_log_27_2019_10_4.png|Graph_long_fast]]
 
- * <a href="https://vimeo.com/364611485">Video spining table , speed : fast , dist : long </a>
+Video results:
+* <a href="https://vimeo.com/364611485">Video spining table , speed : fast , dist : long </a>
 
- [![fast_speed_long](ressources/2019-10_heli2/Screenshot vimeo_long.png)](https://vimeo.com/364611485 "Video spining table , speed : fast , dist : long")
+[![fast_speed_long](ressources/2019-10_heli2/Screenshot vimeo_long.png)](https://vimeo.com/364611485 "Video spining table , speed : fast , dist : long")
 
 
 * <a href="https://review.px4.io/plot_app?log=7b9e4b07-5d78-48df-a80f-ef5f4f15778b"> PX4 review link for the log 34cm radius_ fast : https://review.px4.io/plot_app?log=7b9e4b07-5d78-48df-a80f-ef5f4f15778b</a>
@@ -84,6 +89,8 @@ Comments
 * SDLOG_PROFILE= 83 
 * log at 250 hz , downsample at 125Hz
 
+
+Video results:
  * <a href="https://vimeo.com/364615252">Video spining table , speed : fast , dist : short </a>
 
  [![fast_speed_long](ressources/2019-10_heli2/Screenshot vimeo_short.png)](https://vimeo.com/364615252 "Video spining table , speed : fast , dist : long")
