@@ -66,7 +66,7 @@ Results:
 
  * <a href="https://vimeo.com/363120540">Video </a>
 
-  [![pendulum_validation](ressources/pendulum1/Screenshot _vimeo_pendulum.png)](https://vimeo.com/363120540 "Video pendulum , attemp 3")
+  [![pendulum_validation](ressources/pendulum1/Screenshot_vimeo_pendulum.png)](https://vimeo.com/363120540 "Video pendulum , attemp 3")
 
  __** The Pitch Angle mesurement looks good enough to continue**__
 
