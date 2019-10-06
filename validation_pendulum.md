@@ -1,6 +1,13 @@
-# intro
+# intro #
 
 The idea is to validate the angle logging using a pendulum and overlaying the animation from the logger and the real video.
+
+# Protocole #
+The sensor is attach  to a bar , rotating.the speed is variable
+Then we recontruct the rotation using the "yaw" mesurement of the device.
+and overlay the reconstruction with the reality.
+
+Sometime the bar disapear and the data are 'Nan', it is due to some drop-out of th SD card.
 
 # First attempts 19/09/2019:
 
@@ -64,10 +71,9 @@ Results:
 
 # Ressources: #
 
-* <a href="https://review.px4.io/plot_app?log=115d59c2-5ffb-4938-895c-ed789f14170c"> PX44 review link for the log of attempt 1 and 2 : https://review.px4.io/plot_app?log=115d59c2-5ffb-4938-895c-ed789f14170c</a> 
+* <a href="https://review.px4.io/plot_app?log=115d59c2-5ffb-4938-895c-ed789f14170c"> PX4 review link for the log of attempt 1 and 2 : https://review.px4.io/plot_app?log=115d59c2-5ffb-4938-895c-ed789f14170c</a> 
 
 * <a href="https://review.px4.io/plot_app?log=3487c0a5-0572-4742-be51-a29b747fb739"> PX44 review link for the log of attempt 3 : https://review.px4.io/plot_app?log=3487c0a5-0572-4742-be51-a29b747fb739</a> 
-
 
 # To-Do:
  * understand the missing point

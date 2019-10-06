@@ -4,6 +4,13 @@ the idea is to have a table rotating , where the logger is fixed flat.
 
 * With higher rpm  it wiil help to validate the stability of the Level-horizontal under G
 
+# Protocol #
+The sensor is attach  to a bar ( the distance to denter of rotation can be changed), rotating the speed is variable
+Then we recontruct the rotation using the "pitch" mesurement of the device.
+and overlay the reconstruction with the reality.
+
+Sometime the bar disapear and the data are 'Nan', it is due to some drop-out of th SD card.
+
 ## Spining table construction ##
 
 ###  Dimension ###
@@ -32,9 +39,11 @@ Comments
 
  * <a href="https://vimeo.com/363120540">Video spining table , speed : slow </a>
 
+ [![Slow_speed](ressources/2019_09_heli1/Screenshot_vimeo_run_slow.png)](https://vimeo.com/363120540 "Video spining table , speed : slow")
+
  __** The yaw Angle mesurement looks ok **__
 
-* <a href="https://review.px4.io/plot_app?log=b469450c-b9a0-41b6-a2f5-0f8ef7ec8ca2"> PX44 review link for the log of attempt 3 : https://review.px4.io/plot_app?log=b469450c-b9a0-41b6-a2f5-0f8ef7ec8ca2</a> 
+* <a href="https://review.px4.io/plot_app?log=b469450c-b9a0-41b6-a2f5-0f8ef7ec8ca2"> PX4 review link for the log of attempt 3 : https://review.px4.io/plot_app?log=b469450c-b9a0-41b6-a2f5-0f8ef7ec8ca2</a> 
 
 
 ## Test 04/10/2019 : Fast Rotation ##
@@ -45,7 +54,7 @@ Looks like it's more depend of the rotation speed tahn the G force (appear aroun
 I added more info , on the simulation:
 [[ressources/heli2/legend_graph.png|legend_graph]]
 
-### Test at 34cm  radius###
+### Test at 34cm  radius ###
 
 The radius is 34cm ( from center of rotation , to the middle of the pixracer):
 [[ressources/heli2/Radius_long_fast_speed.jpg|radius_long_fast_speed]]
@@ -54,7 +63,10 @@ Graphs:
 The output curves
 [[ressources/heli2/plot_log_27_2019_10_4.png|Graph_long_fast]]
 
-### Test at 16.5cm  radius###
+* <a href="https://review.px4.io/plot_app?log=7b9e4b07-5d78-48df-a80f-ef5f4f15778b"> PX4 review link for the log 34cm radius_ fast : https://review.px4.io/plot_app?log=7b9e4b07-5d78-48df-a80f-ef5f4f15778b</a>
+
+
+### Test at 16.5cm  radius ###
 
 The radius is cm ( from center of rotation , to the middle of the pixracer):
 [[ressources/heli2/Radius_short_fast_speed.jpg|radius_short_fast_speed]]
@@ -71,7 +83,7 @@ Comments
 
  __** The yaw Angle mesurement looks ok **__
 
-* <a href="https://review.px4.io/plot_app?log=b469450c-b9a0-41b6-a2f5-0f8ef7ec8ca2"> PX44 review link for the log of attempt 3 : https://review.px4.io/plot_app?log=b469450c-b9a0-41b6-a2f5-0f8ef7ec8ca2</a> 
+* <a href="https://review.px4.io/plot_app?log=b469450c-b9a0-41b6-a2f5-0f8ef7ec8ca2"> PX4 review link for the log of attempt 3 : https://review.px4.io/plot_app?log=b469450c-b9a0-41b6-a2f5-0f8ef7ec8ca2</a> 
 
 
 # To-Do: #
