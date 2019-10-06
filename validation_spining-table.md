@@ -42,6 +42,9 @@ Try with fast rotation
 Clearly above a certain speed the result are not good , the virtual horizon level  is lost .
 Looks like it's more depend of the rotation speed tahn the G force (appear around 70 rpm ( rotation per minute)) 
 
+I added more info , on the simulation:
+[[ressources/heli2/legend_graph.png|legend_graph]]
+
 ### Test at 34cm  radius###
 
 The radius is 34cm ( from center of rotation , to the middle of the pixracer):
