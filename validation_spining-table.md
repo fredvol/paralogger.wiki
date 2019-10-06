@@ -65,7 +65,7 @@ Comments
 
 Graphs:
 The output curves
-[[ressources/2019-10_heli2/plot_log_27_2019_10_4.png|Graph_long_fast]]
+[[ressources/2019_10_heli2/plot_log_27_2019_10_4.png|Graph_long_fast]]
 
 Video results:
 * <a href="https://vimeo.com/364611485">Video spining table , speed : fast , dist : long </a>
@@ -78,11 +78,11 @@ Video results:
 ### Test at 16.5cm  radius ###
 
 The radius is cm ( from center of rotation , to the middle of the pixracer):
-[[ressources/2019-10_heli2/Radius_short_fast_speed.jpg|radius_short_fast_speed]]
+[[ressources/2019_10_heli2/Radius_short_fast_speed.jpg|radius_short_fast_speed]]
 
 Graphs:
 The output curves
-[[ressources/2019-10_heli2/plot_log_29_2019_10_4.png|Graph_long_fast]]
+[[ressources/2019_10_heli2/plot_log_29_2019_10_4.png|Graph_long_fast]]
 
 Comments
 * SDLOG_PROFILE= 83 
